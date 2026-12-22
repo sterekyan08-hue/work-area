@@ -1,0 +1,73 @@
+/* Размеры элементов */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Обнуление отступов */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Основные настройки страницы */
+html {
+    height: 100%;
+}
+
+body {
+    min-height: 100%;
+    line-height: 1.5;
+}
+
+/* Заголовки */
+h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+/* Списки */
+ul, ol {
+    list-style: none;
+}
+
+/* Ссылки */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Изображения */
+img, svg, video, canvas {
+    display: block;
+    max-width: 100%;
+}
+
+img, video {
+    height: auto;
+}
+
+/* Элементы форм */
+input, button, textarea, select {
+    font: inherit;
+    color: inherit;
+}
+
+/* Кнопки */
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+/* Поля ввода */
+textarea {
+    resize: vertical;
+}
+
+/* Таблицы */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
